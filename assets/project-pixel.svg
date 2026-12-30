@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Pixel Studio creative design landing page preview">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141125"/>
+      <stop offset="100%" stop-color="#0d111a"/>
+    </linearGradient>
+    <linearGradient id="pg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="pg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#pbg)"/>
+  <circle cx="520" cy="110" r="160" fill="#a855f7" opacity="0.16"/>
+  <circle cx="120" cy="340" r="130" fill="#f472b6" opacity="0.11"/>
+
+  <!-- Artboard Frame -->
+  <rect x="44" y="32" width="552" height="336" rx="18" fill="#12101e" stroke="#4c1d95" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Nav -->
+  <circle cx="76" cy="64" r="9" fill="url(#pg1)"/>
+  <text x="93" y="68" font-family="system-ui, sans-serif" font-weight="700" font-size="13" fill="#faf5ff">pixel.studio</text>
+  <rect x="380" y="60" width="38" height="6" rx="3" fill="#6b7280"/>
+  <rect x="430" y="60" width="38" height="6" rx="3" fill="#6b7280"/>
+  <rect x="480" y="60" width="38" height="6" rx="3" fill="#6b7280"/>
+  <rect x="530" y="52" width="44" height="22" rx="11" fill="url(#pg1)"/>
+
+  <!-- Editorial Headline -->
+  <text x="72" y="138" font-family="system-ui, sans-serif" font-weight="800" font-size="38" fill="#faf5ff" letter-spacing="-1">We craft</text>
+  <text x="72" y="178" font-family="system-ui, sans-serif" font-weight="800" font-size="38" fill="url(#pg1)" letter-spacing="-1">bold visuals.</text>
+  <rect x="72" y="198" width="210" height="8" rx="4" fill="#64748b" opacity="0.55"/>
+  <rect x="72" y="214" width="160" height="8" rx="4" fill="#64748b" opacity="0.35"/>
+  <rect x="72" y="242" width="114" height="34" rx="17" fill="#faf5ff"/>
+  <text x="129" y="263" font-family="system-ui, sans-serif" font-weight="700" font-size="11" fill="#12101e" text-anchor="middle">Explore Work</text>
+  <rect x="198" y="242" width="94" height="34" rx="17" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <text x="245" y="263" font-family="system-ui, sans-serif" font-weight="600" font-size="11" fill="#cbd5e1" text-anchor="middle">Showreel</text>
+
+  <!-- Floating Geometric Collage -->
+  <rect x="352" y="106" width="210" height="162" rx="16" fill="url(#pg1)" opacity="0.92"/>
+  <circle cx="426" cy="176" r="46" fill="#12101e" opacity="0.28"/>
+  <rect x="424" y="148" width="92" height="92" rx="20" fill="url(#pg2)" transform="rotate(14 470 194)" opacity="0.88"/>
+  <circle cx="496" cy="158" r="14" fill="#fde047" opacity="0.9"/>
+
+  <!-- Color Swatch Strip -->
+  <rect x="72" y="302" width="490" height="44" rx="12" fill="#1a172b" stroke="#312e81" stroke-opacity="0.5"/>
+  <text x="92" y="328" font-family="ui-monospace, monospace" font-size="10" fill="#a5b4fc">PALETTE SYSTEM</text>
+  <circle cx="348" cy="324" r="11" fill="#f472b6"/>
+  <circle cx="380" cy="324" r="11" fill="#a855f7"/>
+  <circle cx="412" cy="324" r="11" fill="#6366f1"/>
+  <circle cx="444" cy="324" r="11" fill="#22d3ee"/>
+  <circle cx="476" cy="324" r="11" fill="#fde047"/>
+  <rect x="502" y="314" width="42" height="20" rx="10" fill="#2e2a4a"/>
+  <text x="523" y="327.5" font-family="ui-monospace, monospace" font-size="9" fill="#e2e8f0" text-anchor="middle">Aa Bb</text>
+</svg>

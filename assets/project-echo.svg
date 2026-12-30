@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Echo Music player interface preview">
+  <defs>
+    <linearGradient id="ebg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#130f1f"/>
+      <stop offset="100%" stop-color="#0a0e18"/>
+    </linearGradient>
+    <linearGradient id="eart" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#ebg)"/>
+  <circle cx="200" cy="180" r="170" fill="#ec4899" opacity="0.14"/>
+  <circle cx="470" cy="250" r="160" fill="#06b6d4" opacity="0.12"/>
+
+  <!-- Player Shell -->
+  <rect x="58" y="42" width="524" height="316" rx="24" fill="#151324" fill-opacity="0.92" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Album Cover -->
+  <rect x="92" y="76" width="184" height="184" rx="20" fill="url(#eart)"/>
+  <circle cx="184" cy="168" r="56" fill="#0f0c1d" opacity="0.38"/>
+  <circle cx="184" cy="168" r="24" fill="#0f0c1d"/>
+  <circle cx="184" cy="168" r="6" fill="#f8fafc"/>
+
+  <!-- Track Info & Equalizer -->
+  <text x="308" y="108" font-family="ui-monospace, monospace" font-size="10" fill="#c4b5fd" letter-spacing="1.5">NOW PLAYING</text>
+  <text x="308" y="142" font-family="system-ui, sans-serif" font-weight="800" font-size="28" fill="#f8fafc">Midnight Drift</text>
+  <text x="308" y="168" font-family="system-ui, sans-serif" font-size="14" fill="#94a3b8">Echo Sessions · Synthwave</text>
+
+  <!-- Equalizer Bars -->
+  <g fill="url(#eart)">
+    <rect x="308" y="218" width="9" height="34" rx="4.5"/>
+    <rect x="325" y="198" width="9" height="54" rx="4.5"/>
+    <rect x="342" y="212" width="9" height="40" rx="4.5"/>
+    <rect x="359" y="190" width="9" height="62" rx="4.5"/>
+    <rect x="376" y="206" width="9" height="46" rx="4.5"/>
+    <rect x="393" y="220" width="9" height="32" rx="4.5"/>
+    <rect x="410" y="196" width="9" height="56" rx="4.5"/>
+    <rect x="427" y="210" width="9" height="42" rx="4.5"/>
+    <rect x="444" y="226" width="9" height="26" rx="4.5"/>
+    <rect x="461" y="202" width="9" height="50" rx="4.5"/>
+    <rect x="478" y="216" width="9" height="36" rx="4.5"/>
+    <rect x="495" y="228" width="9" height="24" rx="4.5"/>
+  </g>
+
+  <!-- Progress Bar -->
+  <rect x="92" y="290" width="456" height="6" rx="3" fill="#2e2a45"/>
+  <rect x="92" y="290" width="268" height="6" rx="3" fill="url(#eart)"/>
+  <circle cx="360" cy="293" r="7" fill="#f8fafc"/>
+  <text x="92" y="318" font-family="ui-monospace, monospace" font-size="10" fill="#94a3b8">1:48</text>
+  <text x="548" y="318" font-family="ui-monospace, monospace" font-size="10" fill="#94a3b8" text-anchor="end">3:12</text>
+
+  <!-- Controls -->
+  <circle cx="320" cy="322" r="20" fill="url(#eart)"/>
+  <rect x="313" y="314" width="4.5" height="16" rx="2" fill="#ffffff"/>
+  <rect x="322.5" y="314" width="4.5" height="16" rx="2" fill="#ffffff"/>
+  <path d="M276 315v14l-11-7z" fill="#cbd5e1"/>
+  <path d="M364 315v14l11-7z" fill="#cbd5e1"/>
+</svg>
